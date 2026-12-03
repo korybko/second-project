@@ -1,1 +1,0 @@
-https://github.com/korybko/ono-tebe-nado-ad/tree/main
